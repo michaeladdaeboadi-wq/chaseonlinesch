@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chase Online School</title>
+  <link rel="icon" type="image/png" href="logo-removebg-preview.png" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #1f2933;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0b132b;
+      color: #ffffff;
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+
+    header img {
+  max-width: 220px; /* bigger, clear, professional */
+  margin-bottom: 1.5rem;
+}
+
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    section {
+      padding: 4rem 1.5rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: #0b132b;
+    }
+
+    .section-text {
+      max-width: 900px;
+      margin-bottom: 2rem;
+      color: #374151;
+    }
+
+    .programs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      color: #111827;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+
+    .schedule {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .cta {
+      background: #0b132b;
+      color: #ffffff;
+      text-align: center;
+      padding: 4rem 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .cta h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .cta p {
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 2rem;
+      opacity: 0.9;
+    }
+
+    .cta a {
+      display: inline-block;
+      padding: 0.9rem 2.2rem;
+      background: #fbbf24;
+      color: #111827;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .cta a:hover {
+      background: #f59e0b;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      background: #020617;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <header>
+    <img src="logo-removebg-preview.png" alt="Chase Online School Logo" />
+    <h1>Chase Online School</h1>
+    <p>
+      A professional online learning platform focused on digital skills, financial markets,
+      and creative excellence. Learn online, master valuable skills, and build a future without limits.
+    </p>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section>
+    <h2 class="section-title">What We Do</h2>
+    <p class="section-text">
+      Chase Online School provides structured and mentor-led online training designed to help
+      students master high-demand skills. Our programs are practical, beginner-friendly, and
+      focused on real-world application—turning knowledge into opportunity.
+    </p>
+
+    <div class="programs">
+      <div class="card">
+        <h3>Forex & Crypto Trading</h3>
+        <p>
+          Learn market analysis, risk management, and proven strategies to trade confidently
+          in global financial markets.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Creative Media</h3>
+        <p>
+          Professional training in video editing, photo editing, photography, and videography
+          for content creation and business.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Digital & Tech Skills</h3>
+        <p>
+          Master digital marketing, website development, and social media algorithms to grow
+          brands and online presence.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE SECTION -->
+  <section>
+    <h2 class="section-title">Flexible Class Schedules</h2>
+    <p class="section-text">
+      Our classes are designed to fit your lifestyle. Students are free to choose the schedule
+      that works best for them.
+    </p>
+
+    <div class="schedule">
+      <div class="card">
+        <h3>General Class</h3>
+        <p>
+          Holds 2–3 times per week on student-selected days. Ideal for flexible weekday learning.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Evening Class</h3>
+        <p>
+          Holds 2–3 evenings per week. Perfect for working professionals and students.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Weekend Class</h3>
+        <p>
+          Saturday and Sunday sessions designed for busy individuals.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <div class="cta">
+    <h2>Start Your Learning Journey Today</h2>
+    <p>
+      Gain practical skills, learn from experienced mentors, and position yourself for
+      opportunities in finance, technology, and the digital economy.
+    </p>
+    <a href="apply.html">Apply Now</a>
+  </div>
+
+  <footer>
+    © 2026 Chase Online School. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
